@@ -15,7 +15,7 @@ In your PyPI account's Publishing page, add a pending GitHub publisher:
 | PyPI project name | `jp-pwned` |
 | Owner | `drcircuit` |
 | Repository | `JP-Pwned` |
-| Workflow filename | `pypirel.yml` |
+| Workflow filename | `pypirelease.yml` |
 | Environment | `pypi` |
 
 The workflow requests a short-lived identity token only in the upload job.

@@ -31,7 +31,7 @@ Install the alpha from PyPI once the publishing workflow has completed:
 python -m pip install "jp-pwned[midi]==0.1.0a1"
 ```
 
-The [release workflow](https://github.com/drcircuit/JP-Pwned/actions/workflows/pypirel.yml)
+The [release workflow](https://github.com/drcircuit/JP-Pwned/actions/workflows/pypirelease.yml)
 shows publication status. Source installation is available immediately:
 
 Requires Python 3.10 or newer. Clone the repository and enter its root:
