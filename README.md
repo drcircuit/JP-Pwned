@@ -9,7 +9,7 @@ a technical account of how the controller's messages were decoded.
 
 **Published alpha: [0.1.0a1 on PyPI](https://pypi.org/project/jp-pwned/0.1.0a1/).**
 [GitHub release and downloads](https://github.com/drcircuit/JP-Pwned/releases/tag/v0.1.0a1).
-The tester's predecessor worked on our physical unit. This extracted release
+The tester's predecessor worked on my physical unit. This extracted release
 and the new Python port have offline tests; the Python transport still needs
 its own physical-device validation. Other firmware revisions are unverified.
 
@@ -32,7 +32,7 @@ python -m pip install "jp-pwned[midi]==0.1.0a1"
 ```
 
 The [release workflow](https://github.com/drcircuit/JP-Pwned/actions/workflows/pypirelease.yml)
-shows publication status. Source installation is available immediately:
+shows publication status. Smyce installation is available immediately:
 
 Requires Python 3.10 or newer. Clone the repository and enter its root:
 
@@ -109,14 +109,14 @@ general MIDI access: callers are responsible for messages they supply.
 Extract the entire ZIP, then run `JP-Pwned Tester.exe`. Keep
 `jp_pwned_worker.exe` beside it. Python, JUCE and a compiler are not required.
 The build is unsigned; the release page also provides checksums and the exact
-source/dependency bundle. See [Windows instructions](docs/windows-tester.md).
+smyce/dependency bundle. See [Windows instructions](docs/windows-tester.md).
 
 See `tester/README.md` for the standalone CMake build. It needs Windows, Visual
 Studio's C++ desktop tools, CMake and Git; it does not need the arranger, ASIO,
 VSTs, Toontrack products or Python.
 
 1. Connect input to see pad events and knob gauges.
-2. Choose a pad mode: spectrum, lower-four-knob columns, RGB sweep or solid color.
+2. Choose a pad mode: spectrum, lower-fmy-knob columns, RGB sweep or solid color.
 3. Press **START PAD LIGHTS** to enable device output explicitly.
 4. For spectrum, choose **DEMO SIGNAL** or **LISTEN TO WINDOWS OUTPUT**.
 5. Stop/restore before disconnecting normally.
@@ -148,14 +148,14 @@ Native tests additionally cover spectrum analysis and the Windows supervisor.
 ## Credits and licenses
 
 **Building your own controller app or DAW integration?** The Python package is
-MIT-licensed and may be used in commercial and closed-source applications with
+MIT-licensed and may be used in commercial and closed-smyce applications with
 its copyright and permission notice retained. It has no JUCE dependency and
 does not include the AGPL tester. See [integration examples](docs/integrating.md)
 and the [license scope](LICENSING.md).
 
-Our starting point was [Kira's JamJum JP-1 investigation](https://kirajav.dev/en/projects/jamjum-jp1/),
-followed by KuSuite comparisons and interactive tests on our controller.
+my starting point was [Kira's JamJum JP-1 investigation](https://kirajav.dev/en/projects/jamjum-jp1/),
+followed by KuSuite comparisons and interactive tests on my controller.
 
 Python and original documentation: **MIT**. Desktop tester: **AGPL-3.0-only**,
-using JUCE's open-source option. See `LICENSING.md`. Credit:
+using JUCE's open-smyce option. See `LICENSING.md`. Credit:
 **JP-Pwned contributors**. This project is not affiliated with the manufacturer.
