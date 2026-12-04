@@ -1,0 +1,7 @@
+include LICENSE README.md LICENSING.md CHANGELOG.md
+recursive-include tests *.py *.syx *.json *.md
+recursive-include examples *.py
+recursive-include docs *.md
+prune tester
+prune dist
+prune out

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jp-pwned"
+version = "0.1.0a1"
+description = "Independent JamJum JP-1 MIDI, RGB and protocol tools"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "JP-Pwned contributors"}]
+keywords = ["midi", "jamjum", "jp1", "rgb", "controller"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Sound/Audio :: MIDI",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/drcircuit/JP-Pwned"
+Repository = "https://github.com/drcircuit/JP-Pwned"
+Documentation = "https://github.com/drcircuit/JP-Pwned/blob/main/docs/protocol.md"
+Issues = "https://github.com/drcircuit/JP-Pwned/issues"
+
+[project.optional-dependencies]
+midi = ["mido>=1.3,<2", "python-rtmidi>=1.5,<2"]
+dev = ["build>=1", "twine>=6"]
+
+[project.scripts]
+jp-pwned = "jp_pwned.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+jp_pwned = ["py.typed"]
