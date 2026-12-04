@@ -5,9 +5,9 @@ of protocol archaeology, and a Python library.*
 
 By **JP-Pwned contributors**
 
-> Editorial draft: add your photographs at the markers below and replace the
-> release-link markers after publishing. The Python package is prepared locally,
-> not yet on PyPI. Keep the hardware-validation distinction when editing.
+> Editorial draft: add your photographs at the markers below. The source and
+> Python alpha are now published. Keep the hardware-validation distinction
+> when editing.
 
 I was building a live arranger for musicians. The idea was to conduct a backing
 band while playing: choose a verse, request a fill, repeat a chorus, or let a
@@ -200,9 +200,9 @@ The successful physical result belongs to the preceding C++ tester; the new
 Python transport still needs its own device test. The release notes state that
 plainly.
 
-**[RELEASE LINKS: Add the public GitHub repository and PyPI project after they
-exist. Until then, describe the package as an upcoming alpha and link the source
-installation instructions.]**
+The source and tester build instructions are on [GitHub](https://github.com/drcircuit/JP-Pwned),
+and the Python alpha is on [PyPI](https://pypi.org/project/jp-pwned/0.1.0a1/).
+Install it with `python -m pip install "jp-pwned[midi]==0.1.0a1"`.
 
 The rainbow display was a good excuse to explore. What I wanted from the start
 was a controller that could tell me something useful while I played. Now the

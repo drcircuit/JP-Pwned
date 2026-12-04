@@ -7,8 +7,8 @@ developed while connecting a JP-1 to a live arranger application. It includes
 a small Python package, a rainbow spectrum tester, captured MIDI fixtures, and
 a technical account of how the controller's messages were decoded.
 
-**Alpha: `0.1.0a1`.** Source and release status are available at
-[drcircuit/JP-Pwned](https://github.com/drcircuit/JP-Pwned).
+**Published alpha: [0.1.0a1 on PyPI](https://pypi.org/project/jp-pwned/0.1.0a1/).**
+[GitHub release and downloads](https://github.com/drcircuit/JP-Pwned/releases/tag/v0.1.0a1).
 The tester's predecessor worked on our physical unit. This extracted release
 and the new Python port have offline tests; the Python transport still needs
 its own physical-device validation. Other firmware revisions are unverified.
@@ -25,7 +25,7 @@ its own physical-device validation. Other firmware revisions are unverified.
 
 ## Python quick start
 
-Install the alpha from PyPI once the publishing workflow has completed:
+Install the published alpha from PyPI:
 
 ```powershell
 python -m pip install "jp-pwned[midi]==0.1.0a1"

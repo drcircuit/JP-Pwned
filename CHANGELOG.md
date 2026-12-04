@@ -9,4 +9,6 @@
 - Golden protocol fixtures and offline timeout/device-loss tests.
 - Technical writeup, protocol notes and Medium article draft.
 
-Prepared for review; no PyPI or GitHub publication is implied by this changelog.
+Published on PyPI and as GitHub release `v0.1.0a1` on 2026-12-04.
+A clean installation from PyPI passed all 27 Python offline tests.
+Hardware validation of the new Python transport remains pending.
