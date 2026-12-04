@@ -3,7 +3,7 @@
 *What started as a live-performance feature became a controller tester, a bit
 of protocol archaeology, and a Python library.*
 
-By **JP-Pwned contributors**
+By **DrCiRCUiT**
 
 > Editorial draft: add your photographs at the markers below. The source and
 > Python alpha are now published. Keep the hardware-validation distinction
