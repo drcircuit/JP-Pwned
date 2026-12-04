@@ -105,6 +105,12 @@ general MIDI access: callers are responsible for messages they supply.
 
 ## Desktop tester
 
+**[Download the Windows x64 portable ZIP](https://github.com/drcircuit/JP-Pwned/releases/download/v0.1.0a1/JP-Pwned-Tester-0.1.0a1-windows-x64.zip).**
+Extract the entire ZIP, then run `JP-Pwned Tester.exe`. Keep
+`jp_pwned_worker.exe` beside it. Python, JUCE and a compiler are not required.
+The build is unsigned; the release page also provides checksums and the exact
+source/dependency bundle. See [Windows instructions](docs/windows-tester.md).
+
 See `tester/README.md` for the standalone CMake build. It needs Windows, Visual
 Studio's C++ desktop tools, CMake and Git; it does not need the arranger, ASIO,
 VSTs, Toontrack products or Python.
@@ -140,6 +146,12 @@ restoration, coalescing, worker failure/timeout, CLI dry runs and absolute knobs
 Native tests additionally cover spectrum analysis and the Windows supervisor.
 
 ## Credits and licenses
+
+**Building your own controller app or DAW integration?** The Python package is
+MIT-licensed and may be used in commercial and closed-source applications with
+its copyright and permission notice retained. It has no JUCE dependency and
+does not include the AGPL tester. See [integration examples](docs/integrating.md)
+and the [license scope](LICENSING.md).
 
 Our starting point was [Kira's JamJum JP-1 investigation](https://kirajav.dev/en/projects/jamjum-jp1/),
 followed by KuSuite comparisons and interactive tests on our controller.

@@ -4,6 +4,14 @@ A standalone Windows tester extracted from the working JP-1 integration.
 Its GUI includes a 4×4 pad view, eight knob gauges, MIDI event logging, a control
 guide, RGB sweep across three banks and rainbow spectrum visualization.
 
+## Run without compiling
+
+Download the [Windows x64 ZIP](https://github.com/drcircuit/JP-Pwned/releases/download/v0.1.0a1/JP-Pwned-Tester-0.1.0a1-windows-x64.zip),
+extract everything, and run `JP-Pwned Tester.exe` with `jp_pwned_worker.exe`
+beside it. The portable build includes its C++ runtime. See
+[Windows instructions](../docs/windows-tester.md) for startup controls, license,
+checksums and matching source downloads.
+
 ## Build
 
 Install Visual Studio C++ desktop tools, CMake 3.24+ and Git. From the repository

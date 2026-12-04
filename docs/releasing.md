@@ -62,3 +62,26 @@ KuSuite, manufacturer manuals, music libraries or recordings. If distributing
 native binaries later, include the matching worker, license notices and access
 to corresponding application/dependency source for the exact build. CMake pins
 the official JUCE revision used by the tester.
+
+## Windows portable release
+
+The `v0.1.0a1` release also provides the Windows x64 tester, a corresponding
+source archive including the exact JUCE dependency, and
+`WINDOWS-SHA256SUMS.txt`. Existing Python artifacts are unchanged.
+
+To recreate this packaging, use a clean checkout of the release tag and the
+pinned JUCE checkout. Configure the native build with
+`-DCMAKE_MSVC_RUNTIME_LIBRARY=MultiThreaded` and build Release. Run CTest and
+inspect both executables' dependencies with `dumpbin /dependents`; they should
+not import VCRUNTIME/MSVCP redistributable DLLs. Then run the packaging script
+from the current repository, pointing it at those exact build/source inputs:
+
+```powershell
+python scripts/package_windows.py --source ../jp-pwned-release --juce ../JUCE --build ../jp-pwned-windows-build --output dist/windows
+```
+
+Upload the two resulting ZIP files and `WINDOWS-SHA256SUMS.txt` to the matching
+release. Keep the application/dependency source download clearly linked next
+to the binary. Do not replace the existing wheel/sdist or move an existing tag.
+The binary is currently unsigned. Validate extracted contents and checksums;
+live device and audio tests remain separate, explicitly requested activities.
